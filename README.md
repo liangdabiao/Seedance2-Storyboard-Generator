@@ -19,6 +19,8 @@
 
 新版本来了！真人短剧版： https://github.com/liangdabiao/seedance-storyboard-generator-realman
 
+真人演员级表演skill: https://github.com/liangdabiao/realistic-portrait-video 
+
 本项目升级DeepSeek Harness工作台：https://github.com/liangdabiao/dsh-seedance-studio
 
 同时基于本项目，我再制作几个风格版本给大家试试：
@@ -32,7 +34,7 @@
 用AI声音克隆 + 视频生成模型， 真人视频和语音。 用AI一键生成 数字人播报视频，甚至连口型和表情都极其逼真: 
 https://github.com/liangdabiao/digital-human-koubo
 
-项目首发于linux.do社区，感谢佬友认同： https://linux.do/t/topic/1619920
+ 
 
 
 
