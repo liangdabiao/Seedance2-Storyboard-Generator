@@ -19,7 +19,7 @@
 
 新版本来了！真人短剧版： https://github.com/liangdabiao/seedance-storyboard-generator-realman
 
-真人演员级表演skill: https://github.com/liangdabiao/realistic-portrait-video 
+真人演员表演级skill: https://github.com/liangdabiao/realistic-portrait-video 
 
 本项目升级DeepSeek Harness工作台：https://github.com/liangdabiao/dsh-seedance-studio
 
@@ -30,6 +30,8 @@
 乐高大电影风格： https://github.com/liangdabiao/lego-cinematic-remix
 
 汉风工笔绘画视频skill: https://github.com/liangdabiao/han-gongbi-seedance-storyboard
+
+蒸馏特色风格和生成： https://github.com/liangdabiao/glm-image-skills
 
 如果想不需要付费seedance这些，也能够生成免费的视频，我推荐我这个：  https://github.com/liangdabiao/whiteboard-teacher-video
 
