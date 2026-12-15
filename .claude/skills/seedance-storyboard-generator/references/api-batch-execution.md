@@ -21,7 +21,7 @@
 ## 2. 前置
 
 ```bash
-# key 在 https://www.atlascloud.ai/console 申请
+# key 在 https://www.atlascloud.ai/console?utm_source=github&utm_medium=link&utm_campaign=Seedance2-Storyboard-Generator 申请
 export ATLASCLOUD_API_KEY=<atlascloud-api-key>
 
 # 看余额（key 失效会直接 401）
