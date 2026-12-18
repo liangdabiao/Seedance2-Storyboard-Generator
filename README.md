@@ -19,6 +19,8 @@
 
 新版本来了！真人短剧版： https://github.com/liangdabiao/seedance-storyboard-generator-realman
 
+可灵超级动画skill: https://github.com/liangdabiao/kling-extreme-performance
+
 真人演员表演级skill: https://github.com/liangdabiao/realistic-portrait-video 
 
 本项目升级DeepSeek Harness工作台：https://github.com/liangdabiao/dsh-seedance-studio
